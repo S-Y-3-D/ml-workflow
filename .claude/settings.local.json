@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"D:\\\\Personal\\\\Cowork\" -Force)",
+      "Bash(Select-Object Name, FullName, PSIsContainer)",
+      "Bash(Get-Content *)",
+      "PowerShell([System.IO.File]::ReadAllText\\(\"D:\\\\Personal\\\\Cowork\\\\.claude\\\\skills\\\\new-experiment\\\\SKILL.md\"\\))",
+      "PowerShell([System.IO.File]::ReadAllText\\(\"D:\\\\Personal\\\\Cowork\\\\.claude\\\\skills\\\\commit-run\\\\SKILL.md\"\\))",
+      "Bash(New-Item -Path \"D:\\\\Personal\\\\Cowork\\\\test.py\" -ItemType File -Force)",
+      "Bash(Out-Null)",
+      "Skill(update-config)",
+      "Bash(Test-Path \"D:\\\\Personal\\\\Cowork\\\\experiments\")",
+      "Bash(Get-ChildItem \"D:\\\\Personal\\\\Cowork\" -ErrorAction SilentlyContinue)",
+      "Bash(Select-Object Name, PSIsContainer)"
+    ]
+  }
+}

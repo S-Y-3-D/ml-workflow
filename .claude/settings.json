@@ -1,0 +1,21 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "powershell",
+            "command": "$d = [Console]::In.ReadToEnd() | ConvertFrom-Json; $f = $d.tool_input.file_path; if ($f -match '\\.py$') { black $f; isort $f }"
+          },
+          {
+            "type": "command",
+            "shell": "powershell",
+            "command": "$d = [Console]::In.ReadToEnd() | ConvertFrom-Json; $f = $d.tool_input.file_path; if ($f -match '\\.ipynb$') { jupyter nbconvert --clear-output --inplace $f }"
+          }
+        ]
+      }
+    ]
+  }
+}
